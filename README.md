@@ -1,11 +1,15 @@
-<div align="center">
+# pylearn
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Duolingo-style Python learning prototype. Architecture follows ludolang at commit 1a6c449 (before the asset overhaul).
 
-  <h1>Built with AI Studio</h2>
+    npm install
+    npm run dev          # http://localhost:5173
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- `src/components/Layout.tsx`: left sidebar, page, right sidebar (stats + daily quests), footer nav below 1024px
+- `src/features/Learn`: sticky unit banner, zig-zag path, lesson popover, scroll-to-current button
+- `src/features/Lesson`: hearts, re-queued mistakes, SFX and Lottie effects
+- `src/features/Social`: Leaderboard, Quests (daily + monthly), Profile, Avatar, Courses
+- `src/store/store.ts`: local persisted store (XP, gems, streak, quests) standing in for ludolang's backend
+- Hosted single-file build: `VITE_MEMORY=1 npm run build`, then inline dist/ into one HTML file
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+Icons, sounds and the DIN font come from the old ludolang repo and are Duolingo's. Replace them before any public launch.
